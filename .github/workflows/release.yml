@@ -27,7 +27,7 @@ jobs:
         with:
           images: aidanbaros/wishlist
           tags: |
-            type=semver,patern={{version}}
+            type=semver, patern={{version}}
             type=sha,format=short
             type=raw,value=latest
 
